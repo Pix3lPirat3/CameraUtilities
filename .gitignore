@@ -1,0 +1,6 @@
+# Compiled Code
+bin/
+obj/
+
+# Temporary Files
+*.json
